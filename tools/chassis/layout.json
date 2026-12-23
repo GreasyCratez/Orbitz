@@ -1,0 +1,150 @@
+{
+ "name": "Orbitz",
+ "cells": [
+  {
+   "par": "X Pos",
+   "c": 0,
+   "r": 0,
+   "switch": false,
+   "steps": 0
+  },
+  {
+   "par": "Y Pos",
+   "c": 0,
+   "r": 1,
+   "switch": false,
+   "steps": 0
+  },
+  {
+   "par": "Radius",
+   "c": 0,
+   "r": 2,
+   "switch": false,
+   "steps": 0
+  },
+  {
+   "par": "Speed",
+   "c": 0,
+   "r": 3,
+   "switch": false,
+   "steps": 0
+  },
+  {
+   "par": "Doppler",
+   "c": 1,
+   "r": 0,
+   "switch": false,
+   "steps": 0
+  },
+  {
+   "par": "Distance",
+   "c": 1,
+   "r": 1,
+   "switch": false,
+   "steps": 0
+  },
+  {
+   "par": "Size",
+   "c": 1,
+   "r": 2,
+   "switch": false,
+   "steps": 0
+  },
+  {
+   "par": "Follow",
+   "c": 1,
+   "r": 3,
+   "switch": false,
+   "steps": 0
+  },
+  {
+   "par": "Width",
+   "c": 2,
+   "r": 0,
+   "switch": false,
+   "steps": 0
+  },
+  {
+   "par": "Air",
+   "c": 2,
+   "r": 1,
+   "switch": false,
+   "steps": 0
+  },
+  {
+   "par": "Shape",
+   "c": 2,
+   "r": 2,
+   "switch": false,
+   "steps": 5
+  },
+  {
+   "par": "Reverse",
+   "c": 2,
+   "r": 3,
+   "switch": true,
+   "steps": 0
+  },
+  {
+   "par": "Wander",
+   "c": 3,
+   "r": 0,
+   "switch": false,
+   "steps": 0
+  },
+  {
+   "par": "Glide",
+   "c": 3,
+   "r": 1,
+   "switch": false,
+   "steps": 0
+  },
+  {
+   "par": "Mix",
+   "c": 3,
+   "r": 2,
+   "switch": false,
+   "steps": 0
+  },
+  {
+   "par": "Level",
+   "c": 3,
+   "r": 3,
+   "switch": false,
+   "steps": 0
+  }
+ ],
+ "colours": [
+  [
+   172,
+   146,
+   226
+  ],
+  [
+   84,
+   190,
+   182
+  ],
+  [
+   236,
+   180,
+   70
+  ]
+ ],
+ "print": [
+  "doppler orbit",
+  "Mod",
+  "a body with a moon on a tilted orbit; the near side of the orbit passes in front",
+  "Orbit Center",
+  [
+   "Orbit",
+   "Space",
+   "Path"
+  ],
+  {},
+  [
+   "X Pos",
+   "Y Pos"
+  ]
+ ]
+}

@@ -1,0 +1,47 @@
+{
+  "name": "Orbitz",
+  "manufacturer": "GreasyCratez",
+  "version": "0.2.1",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "Orbz",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "ORBITZ",
+  "knobs": [
+    {
+      "parameter": 4,
+      "label": "Speed"
+    },
+    {
+      "parameter": 3,
+      "label": "Radius"
+    },
+    {
+      "parameter": 13,
+      "label": "Mix"
+    }
+  ],
+  "shiftKnobs": [
+    {
+      "parameter": 5,
+      "label": "Doppler"
+    },
+    {
+      "parameter": 6,
+      "label": "Distance"
+    },
+    {
+      "parameter": 7,
+      "label": "Size"
+    }
+  ],
+  "file32": "VST/orbitz-arm32.so",
+  "file64": "VST/orbitz-arm64.so",
+  "description": "A Doppler machine for sound design: your sound becomes a source that circles the listener. Place the orbit on an XY pad, set its radius, speed and shape, and choose how much the pitch bends as it passes, how much it fades with distance and how much the air dulls it.",
+  "author": "GreasyCratez",
+  "url": "",
+  "license": "MIT"
+}

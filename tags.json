@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "orbitz",
+  "kind": "effect",
+  "style": "modulation",
+  "family": "Mod",
+  "tags": [
+    "panner",
+    "vibrato",
+    "tremolo",
+    "spatial",
+    "orbit",
+    "sound-design",
+    "experimental",
+    "morphing"
+  ],
+  "clap": [
+    "audio-effect",
+    "tremolo",
+    "stereo"
+  ],
+  "vst3": "Fx|Spatial|Modulation"
+}
